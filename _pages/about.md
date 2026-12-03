@@ -32,11 +32,6 @@ See also my [Google Scholar profile](https://scholar.google.com/citations?user=H
 ACM/IEEE ASP-DAC, 2027. *Accepted; to appear.*  
 [arXiv](https://arxiv.org/abs/2609.25637) · [PDF](https://arxiv.org/pdf/2609.25637)
 
-**[Guarded Equivalence Predicates for Scalable Formal Hardware Information-Flow Verification](https://arxiv.org/abs/2606.22063)**  
-**L. Dai**, Y. Gao, M. Morsali, and M. R. Stan.  
-arXiv, 2026.  
-[Paper](https://arxiv.org/abs/2606.22063) · [PDF](https://arxiv.org/pdf/2606.22063)
-
 **[NetLossBench: A Tiered Benchmark for GNN Hardware Trojan Detectors under Partial Netlist Observations](https://dl.acm.org/doi/10.1145/3787109.3815316)**  
 **L. Dai**, Y. Gao, M. Morsali, and M. R. Stan.  
 ACM/IEEE GLSVLSI, 2026.  
@@ -47,40 +42,15 @@ Y. Gao, **L. Dai**, J. Yin, X. Guo, and M. R. Stan.
 IEEE/ACM MICRO, 2026. *Accepted; to appear.*  
 [arXiv](https://arxiv.org/abs/2609.04724) · [PDF](https://arxiv.org/pdf/2609.04724)
 
-**[Mutable Inference: Architecting LLM Accelerators for Inference-Time Learning](https://arxiv.org/abs/2611.18523)**  
-Y. Gao, **L. Dai**, M. Morsali, J. Huo, and M. R. Stan.  
-arXiv, 2026.  
-[arXiv](https://arxiv.org/abs/2611.18523) · [PDF](https://arxiv.org/pdf/2611.18523)
-
 **[High-Performance Low-Power Adiabatic Systolic Array Design in Advanced FinFET Nodes](https://arxiv.org/abs/2608.30058)**  
 J. Yin, **L. Dai**, Y. Gao, and M. R. Stan.  
 IEEE ICCD, 2026. *Accepted; to appear.* <span class="pub-badge pub-badge--award">🏆 Best Paper Award</span>  
 [arXiv](https://arxiv.org/abs/2608.30058) · [PDF](https://arxiv.org/pdf/2608.30058)
 
-**[Delayed Coupling Restores Ising Phase Dynamics in Physical Oscillator Networks](https://arxiv.org/abs/2607.16634)**  
-Y. Cheng, **L. Dai**, M. R. Stan, and Z. Lin.  
-arXiv, 2026.  
-[arXiv](https://arxiv.org/abs/2607.16634) · [PDF](https://arxiv.org/pdf/2607.16634)
-
 **[Efficient Floating-Point Divider based on Hybrid Cubic-Quadratic Goldschmidt Algorithm](https://doi.org/10.1109/ISCAS56072.2025.11043381)**  
 **L. Dai**, H. Zhu, Y. Wang, and X. Lou.  
 IEEE ISCAS, 2025.  
 [Paper](https://doi.org/10.1109/ISCAS56072.2025.11043381)
-
-**[Low-Latency High-Throughput Multi-Precision Fused Floating-Point Division and Square-Root Unit Design](https://doi.org/10.1109/VLSITSA60681.2024.10546355)**  
-**L. Dai**, H. Zhu, B. Yuan, C. Yang, Y. Wang, and X. Lou.  
-IEEE VLSI-TSA, 2024.  
-[Paper](https://doi.org/10.1109/VLSITSA60681.2024.10546355)
-
-**[Error Analysis for Fused Floating-Point Square-Root and Division based on Goldschmidt Algorithm](https://ieeexplore.ieee.org/document/10198192)**  
-**L. Dai**, B. Yuan, Y. Wang, C. Yang, and X. Lou.  
-IEEE NEWCAS, 2023.  
-[Paper](https://ieeexplore.ieee.org/document/10198192)
-
-**[A Numerical-based Parametric Error Analysis Method for Goldschmidt Floating Point Division](https://arxiv.org/abs/2305.03728)**  
-B. Yuan, **L. Dai**, and X. Lou.  
-arXiv, 2023.  
-[arXiv](https://arxiv.org/abs/2305.03728) · [PDF](https://arxiv.org/pdf/2305.03728)
 
 ## Education
 
