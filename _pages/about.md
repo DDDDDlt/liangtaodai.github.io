@@ -11,7 +11,7 @@ My research interests are VLSI, AI hardware, and hardware security. My projects 
 
 - **VLSI:** an adiabatic systolic array in 16&nbsp;nm FinFET, a 12&nbsp;nm test chip that I lead (now in tape-out), oscillator-based Ising machines, and floating-point dividers.
 - **AI hardware:** FlexPosit, an LLM accelerator with tunable precision, from PyTorch quantization to an FPGA prototype.
-- **Hardware security:** SLED-IFV, LLM-guided formal verification of information flow, and NetLossBench, a benchmark for hardware Trojan detectors.
+- **Hardware security:** formal verification of information flow, with SLED-IFV (LLM-guided proof decomposition) and GS-IC3 (a modified IC3/PDR algorithm, under review).
 
 ## News
 
