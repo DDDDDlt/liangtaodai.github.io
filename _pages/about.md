@@ -1,6 +1,7 @@
 ---
 permalink: /
 layout: home
+title: "Liangtao Dai"
 ---
 
 ## About Me
