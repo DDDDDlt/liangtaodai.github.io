@@ -1,0 +1,15 @@
+# Homepage news, newest first. `text` is Markdown; put awards in <b class="hl">...</b>.
+- date: "2026/11"
+  text: 'Our **adiabatic systolic array** paper received the <b class="hl">Best Paper Award</b> at [*ICCD 2026*](https://www.iccd-conf.com/2026/awards.html).'
+- date: "2026/09"
+  text: 'First-author paper **SLED-IFV** accepted to *ASP-DAC 2027*.'
+- date: "2026/08"
+  text: '**FlexPosit** accepted to [*MICRO 2026*](https://www.microarch.org/micro59/).'
+- date: "2026/06"
+  text: 'First-author paper **NetLossBench** published at *GLSVLSI 2026*.'
+- date: "2026"
+  text: 'Selected as a <b class="hl">DAC Young Fellow</b> at the *Design Automation Conference*.'
+- date: "2025/08"
+  text: 'Started my Ph.D. at the *University of Virginia* with a <b class="hl">Provost Fellowship</b>.'
+- date: "2025/05"
+  text: 'First-author paper on a **floating-point divider** published at *ISCAS 2025*, with a Student Travel Grant.'

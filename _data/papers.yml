@@ -1,0 +1,42 @@
+# Homepage publications, newest first. Write your own name as **L. Dai**.
+- year: 2027
+  title: "SLED-IFV: Solver-Validated LLM-Guided Decomposition for Scalable Hardware Information-Flow Verification"
+  url: https://arxiv.org/abs/2609.25637
+  authors: "**L. Dai**, Y. Gao, M. Morsali, and M. R. Stan"
+  venue: "ACM/IEEE ASP-DAC, 2027"
+  note: "To appear"
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2609.25637"}
+    - {name: PDF, url: "https://arxiv.org/pdf/2609.25637"}
+- year: 2026
+  title: "FlexPosit: Tunable Fractional Precision for LLM Inference Accelerators"
+  url: https://arxiv.org/abs/2609.04724
+  authors: "Y. Gao, **L. Dai**, J. Yin, X. Guo, and M. R. Stan"
+  venue: "IEEE/ACM MICRO, 2026"
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2609.04724"}
+    - {name: PDF, url: "https://arxiv.org/pdf/2609.04724"}
+    - {name: Code, url: "https://github.com/hplp/FlexPosit"}
+- year: 2026
+  title: "High-Performance Low-Power Adiabatic Systolic Array Design in Advanced FinFET Nodes"
+  url: https://arxiv.org/abs/2608.30058
+  authors: "J. Yin, **L. Dai**, Y. Gao, and M. R. Stan"
+  venue: "IEEE ICCD, 2026"
+  award: "Best Paper Award"
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2608.30058"}
+    - {name: PDF, url: "https://arxiv.org/pdf/2608.30058"}
+- year: 2026
+  title: "NetLossBench: A Tiered Benchmark for GNN Hardware Trojan Detectors under Partial Netlist Observations"
+  url: https://dl.acm.org/doi/10.1145/3787109.3815316
+  authors: "**L. Dai**, Y. Gao, M. Morsali, and M. R. Stan"
+  venue: "ACM/IEEE GLSVLSI, 2026"
+  links:
+    - {name: Paper, url: "https://dl.acm.org/doi/10.1145/3787109.3815316"}
+- year: 2025
+  title: "Efficient Floating-Point Divider based on Hybrid Cubic-Quadratic Goldschmidt Algorithm"
+  url: https://doi.org/10.1109/ISCAS56072.2025.11043381
+  authors: "**L. Dai**, H. Zhu, Y. Wang, and X. Lou"
+  venue: "IEEE ISCAS, 2025"
+  links:
+    - {name: Paper, url: "https://doi.org/10.1109/ISCAS56072.2025.11043381"}
