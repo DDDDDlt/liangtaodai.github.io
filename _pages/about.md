@@ -7,9 +7,7 @@ layout: home
 
 I'm a second-year Ph.D. student in Computer Engineering at the University of Virginia, working in the [High-Performance Low-Power Lab (HPLP)](https://engineering.virginia.edu/labs-groups/high-performance-low-power-lab) with Prof. Mircea R. Stan.
 
-My research is on **hardware design and verification for edge computing**. I develop formal methods that prove chips do not leak secrets, and design energy-efficient hardware for AI, from LLM accelerators to adiabatic circuits.
-
-I lead a 12&nbsp;nm FinFET test chip, now in tape-out.
+My research interests are **VLSI**, **AI hardware**, and **hardware security**. I am leading a 12&nbsp;nm FinFET test chip, now in tape-out.
 
 ## News
 
