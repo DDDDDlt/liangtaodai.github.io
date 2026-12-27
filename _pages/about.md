@@ -5,13 +5,11 @@ layout: home
 
 ## About Me
 
-I am a second-year Ph.D. student in Computer Engineering at the University of Virginia, where I work in the [High-Performance Low-Power Lab (HPLP)](https://engineering.virginia.edu/labs-groups/high-performance-low-power-lab) with Prof. Mircea R. Stan. Before that, I received my B.Eng. from ShanghaiTech University, where I was advised by Prof. Xin Lou.
+I'm a second-year Ph.D. student in Computer Engineering at the University of Virginia, working in the [High-Performance Low-Power Lab (HPLP)](https://engineering.virginia.edu/labs-groups/high-performance-low-power-lab) with Prof. Mircea R. Stan.
 
-My research focuses on **hardware design and verification for edge computing**, where devices must be secure enough to hold personal data and efficient enough to run on a battery.
+My research is on **hardware design and verification for edge computing**. I develop formal methods that prove chips do not leak secrets, and design energy-efficient hardware for AI, from LLM accelerators to adiabatic circuits.
 
-On the security side, I develop scalable formal methods that prove a hardware design does not leak secrets, combining IC3/PDR-based model checking with LLM-guided, solver-validated decomposition, and I study GNN-based hardware Trojan detection.
-
-On the efficiency side, I work on LLM accelerators that scale their precision and keep learning during inference, and on adiabatic computing in advanced FinFET nodes, where I lead a 12&nbsp;nm FinFET test chip now in tape-out. I also explore oscillator-based Ising machines.
+I lead a 12&nbsp;nm FinFET test chip, now in tape-out.
 
 ## News
 
